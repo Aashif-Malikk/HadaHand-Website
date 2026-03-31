@@ -253,7 +253,7 @@ class LumièreApp {
             </div>
             <div class="product-info">
                 <h3 class="product-name">${product.name}</h3>
-                <div class="product-price">$${product.price.toLocaleString()}</div>
+                <div class="product-price">₹${product.price.toLocaleString()}</div>
                 <p class="product-description">${product.description}</p>
             </div>
         </div>
@@ -370,7 +370,7 @@ class LumièreApp {
             </div>
             <div class="product-info">
                 <h3 class="product-name">${product.name}</h3>
-                <div class="product-price">$${product.price.toLocaleString()}</div>
+                <div class="product-price">₹${product.price.toLocaleString()}</div>
                 <p class="product-description">${product.description}</p>
                 <button class="remove-favorite" data-product-id="${product.id}">
                     <i class="fas fa-times"></i> Remove
